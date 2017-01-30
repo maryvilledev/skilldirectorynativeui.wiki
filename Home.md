@@ -1,5 +1,5 @@
 ##Welcome to skilldirectorynativeui wiki!
 ###ToC
 * [Navigation](./Navigation)
-* [Layout](#)
-* [Networking](#)
+* [Layout](./Layout)
+* [Networking](./Networking)
