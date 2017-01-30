@@ -1,0 +1,2 @@
+#Networking
+Networking is done using `axios` calls (<https://github.com/mzabriskie/axios/>). This is a promised-based API. When the promise is fulfilled the state of the calling component is modified and React automatically re-renders the component. This transition is typically seamless.
