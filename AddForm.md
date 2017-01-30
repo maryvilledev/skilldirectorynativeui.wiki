@@ -29,3 +29,5 @@ Pass this array as a `forms` prop to the `AddForm` component. You must also incl
 will display
 
 ![l33t selector modal](http://i.imgur.com/Ihj84ET.png)
+
+and will return `['Enter name here..., 'Developer']` to the `doPOST(name, type)` function.
