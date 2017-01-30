@@ -1,5 +1,8 @@
 ##Welcome to skilldirectorynativeui wiki!
-###ToC
+###Components
+* [AddForm](./AddForm)
+
+###Descriptions
 * [Navigation](./Navigation)
 * [Layout](./Layout)
 * [Networking](./Networking)
