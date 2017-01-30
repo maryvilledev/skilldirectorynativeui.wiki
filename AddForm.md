@@ -28,4 +28,4 @@ Pass this array as a `forms` prop to the `AddForm` component. You must also incl
       />
 will display
 
-#TODO insert image
+![l33t selector modal](http://i.imgur.com/Ihj84ET.png)
