@@ -19,16 +19,14 @@ Pass this array as a `forms` prop to the `AddForm` component. You must also incl
 ##Example
 
       <AddForm
-      forms = {[
-        {type: FORM_TYPE.TEXT, label: 'Name', multiline: false},
-        {type: FORM_TYPE.PICKER, label: 'Type', items: ['Developer', 'Noob']}
-      ]}
-      visible = {this.state.visible}
-      onSubmit = {vals => this.doPOST(...vals)}
-      onClose = {() => this.setState({visible: false})}
+        forms={[
+          {type: FORM_TYPE.TEXT, label: 'Name', multiline: true},
+          {type: FORM_TYPE.PICKER, label: 'Alliance', items: ['Jedi', 'Sith']},
+          {type: FORM_TYPE.SWITCH, label: "Last Of"}
+        ]}
+        visible={this.state.addFormVisible}
+        onSubmit={vals => this.doPOST(...vals)}
+        onClose={() => this.setState({addFormVisible: false})}
       />
-will display
 
-![l33t selector modal](http://i.imgur.com/Ihj84ET.png)
-
-and will return `['Enter name here...', 'Developer']` to the `doPOST(name, type)` function.
+![l33t selector modal](http://i.imgur.com/cnVqHML.png)
