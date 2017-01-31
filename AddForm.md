@@ -5,6 +5,7 @@ To utilize the `AddForm`, create an array of objects with a `type` field.
 `type` may be one of:
 * `FORM_TYPE.TEXT`
 * `FORM_TYPE.PICKER`
+* `FORM_TYPE.SWITCH`
 
 Along with `TEXT`, include a `placeholder` field.  
 Along with `PICKER`, include a `items` field, which is an array of strings that will be able to be selected.  
