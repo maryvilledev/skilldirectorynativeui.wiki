@@ -7,7 +7,7 @@ To utilize the `AddForm`, create an array of objects with a `type` field.
 * `FORM_TYPE.PICKER`
 * `FORM_TYPE.SWITCH`
 
-Along with `TEXT`, include a `placeholder` field.  
+Along with `TEXT`, include a `multiline` field.  
 Along with `PICKER`, include a `items` field, which is an array of strings that will be able to be selected.  
 In addition, both support a `label` field, which will display above the form element.
 
@@ -20,7 +20,7 @@ Pass this array as a `forms` prop to the `AddForm` component. You must also incl
 
       <AddForm
       forms = {[
-        {type: FORM_TYPE.TEXT, label: 'Name', placeholder: 'Enter name here...'},
+        {type: FORM_TYPE.TEXT, label: 'Name', multiline: false},
         {type: FORM_TYPE.PICKER, label: 'Type', items: ['Developer', 'Noob']}
       ]}
       visible = {this.state.visible}
@@ -31,4 +31,4 @@ will display
 
 ![l33t selector modal](http://i.imgur.com/Ihj84ET.png)
 
-and will return `['Enter name here..., 'Developer']` to the `doPOST(name, type)` function.
+and will return `['Enter name here...', 'Developer']` to the `doPOST(name, type)` function.
