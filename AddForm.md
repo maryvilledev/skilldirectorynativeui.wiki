@@ -18,10 +18,10 @@ Pass this array as a `forms` prop to the `AddForm` component. You must also incl
 ##Example
 
       <AddForm
-      forms = {{
+      forms = {[
         {type: FORM_TYPE.TEXT, label: 'Name', placeholder: 'Enter name here...'},
         {type: FORM_TYPE.PICKER, label: 'Type', items: ['Developer', 'Noob']}
-      }}
+      ]}
       visible = {this.state.visible}
       onSubmit = {vals => this.doPOST(...vals)}
       onClose = {() => this.setState({visible: false})}
